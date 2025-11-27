@@ -1,0 +1,2366 @@
+[
+  {
+    "customer_id": "CUS921222",
+    "name": "Michael Frye",
+    "age": 40,
+    "nationality": "British",
+    "occupation": "Software Engineer",
+    "address": "3930 Farrell Motorway, New Angelamouth, WV 20727",
+    "customer_type": "SME",
+    "onboarding_date": "2015-02-11",
+    "last_kyc_date": "2023-09-08",
+    "pep_status": "No",
+    "risk_score": 28,
+    "risk_level": "Low",
+    "transaction_flags": [
+      "Frequent international transfers"
+    ],
+    "alerts_history": [],
+    "missing_documents": [
+      "Address proof"
+    ],
+    "recommended_documents": [
+      "Address proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-09-08. Minor discrepancies resolved.",
+    "id_proof": "Passport_1614052",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_40571",
+    "last_email_sent": "2024-06-06",
+    "customer_responses": "Partially responded",
+    "account_balance": 966614,
+    "monthly_transactions": 145,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Bradley Gibson",
+    "case_priority": "Low",
+    "due_date": "2025-12-20"
+  },
+  {
+    "customer_id": "CUS513328",
+    "name": "John Pruitt",
+    "age": 57,
+    "nationality": "Indian",
+    "occupation": "Import/Export Business",
+    "address": "4000 Michael Tunnel, West Anthonyberg, DE 03580",
+    "customer_type": "SME",
+    "onboarding_date": "2015-05-09",
+    "last_kyc_date": "2023-08-15",
+    "pep_status": "No",
+    "risk_score": 32,
+    "risk_level": "Medium",
+    "transaction_flags": [],
+    "alerts_history": [
+      "High-risk jurisdiction",
+      "PEP connection"
+    ],
+    "missing_documents": [
+      "Address proof"
+    ],
+    "recommended_documents": [
+      "Address proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-08-15. Pending document verification.",
+    "id_proof": "Passport_4530399",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_70945",
+    "last_email_sent": "2024-02-07",
+    "customer_responses": "Requested extension",
+    "account_balance": 1381719,
+    "monthly_transactions": 179,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Patrick Smith",
+    "case_priority": "Low",
+    "due_date": "2025-12-21"
+  },
+  {
+    "customer_id": "CUS755234",
+    "name": "Wanda Huff",
+    "age": 39,
+    "nationality": "British",
+    "occupation": "Teacher",
+    "address": "Unit 2100 Box 6320, DPO AE 85642",
+    "customer_type": "Retail",
+    "onboarding_date": "2019-08-03",
+    "last_kyc_date": "2023-09-29",
+    "pep_status": "No",
+    "risk_score": 45,
+    "risk_level": "Medium",
+    "transaction_flags": [],
+    "alerts_history": [],
+    "missing_documents": [
+      "Updated ID proof",
+      "Tax returns"
+    ],
+    "recommended_documents": [
+      "Updated ID proof",
+      "Tax returns"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-09-29. No issues found.",
+    "id_proof": "Passport_9858563",
+    "address_proof": "Utility Bill",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-12-18",
+    "customer_responses": "No response yet",
+    "account_balance": 1353087,
+    "monthly_transactions": 88,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Charles Stone",
+    "case_priority": "Medium",
+    "due_date": "2025-12-18"
+  },
+  {
+    "customer_id": "CUS808299",
+    "name": "Yvonne Oliver",
+    "age": 69,
+    "nationality": "British",
+    "occupation": "Healthcare Provider",
+    "address": "973 Linda Points Suite 774, New Ronald, MS 34917",
+    "customer_type": "SME",
+    "onboarding_date": "2018-05-24",
+    "last_kyc_date": "2021-12-14",
+    "pep_status": "No",
+    "risk_score": 25,
+    "risk_level": "Low",
+    "transaction_flags": [
+      "High-value transactions"
+    ],
+    "alerts_history": [],
+    "missing_documents": [
+      "Source of funds declaration"
+    ],
+    "recommended_documents": [
+      "Source of funds declaration"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-12-14. Enhanced monitoring recommended.",
+    "id_proof": "Passport_4414240",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_93623",
+    "last_email_sent": "2024-11-22",
+    "customer_responses": "Requested extension",
+    "account_balance": 9011516,
+    "monthly_transactions": 113,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Barbara Lamb",
+    "case_priority": "Low",
+    "due_date": "2025-12-13"
+  },
+  {
+    "customer_id": "CUS165954",
+    "name": "Patricia Richards",
+    "age": 39,
+    "nationality": "Indian",
+    "occupation": "IT Services",
+    "address": "34336 Kristy Spurs, Gregoryview, IA 15260",
+    "customer_type": "SME",
+    "onboarding_date": "2017-10-05",
+    "last_kyc_date": "2022-11-28",
+    "pep_status": "No",
+    "risk_score": 31,
+    "risk_level": "Medium",
+    "transaction_flags": [],
+    "alerts_history": [],
+    "missing_documents": [
+      "Source of funds declaration",
+      "Income proof"
+    ],
+    "recommended_documents": [
+      "Source of funds declaration",
+      "Income proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-11-28. Enhanced monitoring recommended.",
+    "id_proof": "Passport_7795533",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_85658",
+    "last_email_sent": "2024-09-08",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 5298808,
+    "monthly_transactions": 184,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Brian Long",
+    "case_priority": "Low",
+    "due_date": "2025-12-08"
+  },
+  {
+    "customer_id": "CUS652281",
+    "name": "John Knight",
+    "age": 69,
+    "nationality": "Australian",
+    "occupation": "Import/Export Business",
+    "address": "05701 Nicole Orchard, Sanfordmouth, MT 42125",
+    "customer_type": "Retail",
+    "onboarding_date": "2015-10-31",
+    "last_kyc_date": "2021-12-04",
+    "pep_status": "No",
+    "risk_score": 72,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Large cash deposits",
+      "Frequent international transfers"
+    ],
+    "alerts_history": [
+      "Sanctions list match",
+      "AML screening hit",
+      "Unusual activity pattern"
+    ],
+    "missing_documents": [
+      "Tax returns",
+      "Business registration",
+      "Bank statements"
+    ],
+    "recommended_documents": [
+      "Tax returns",
+      "Business registration",
+      "Bank statements",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-12-04. Pending document verification.",
+    "id_proof": "Passport_7769836",
+    "address_proof": "Rental Agreement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-07-05",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 7934034,
+    "monthly_transactions": 19,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Jennifer Hoffman",
+    "case_priority": "High",
+    "due_date": "2025-12-20"
+  },
+  {
+    "customer_id": "CUS693177",
+    "name": "Janet Nunez",
+    "age": 47,
+    "nationality": "British",
+    "occupation": "Trader",
+    "address": "6471 John Meadows Suite 678, South Brenda, UT 10128",
+    "customer_type": "Corporate",
+    "onboarding_date": "2020-11-16",
+    "last_kyc_date": "2022-01-17",
+    "pep_status": "No",
+    "risk_score": 50,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Structuring patterns detected",
+      "Unusual transaction patterns"
+    ],
+    "alerts_history": [
+      "AML screening hit"
+    ],
+    "missing_documents": [
+      "Tax returns"
+    ],
+    "recommended_documents": [
+      "Tax returns"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-01-17. Pending document verification.",
+    "id_proof": "Passport_5399592",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_35387",
+    "last_email_sent": "2024-10-31",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 5810256,
+    "monthly_transactions": 77,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Dr. Haley Mcbride MD",
+    "case_priority": "Medium",
+    "due_date": "2025-12-21"
+  },
+  {
+    "customer_id": "CUS414548",
+    "name": "Carol Cervantes",
+    "age": 45,
+    "nationality": "British",
+    "occupation": "Manager",
+    "address": "78481 Cox Station Apt. 154, Lorraineshire, NV 46667",
+    "customer_type": "SME",
+    "onboarding_date": "2019-06-14",
+    "last_kyc_date": "2022-05-08",
+    "pep_status": "No",
+    "risk_score": 76,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Round-number transactions",
+      "High-value transactions",
+      "Unusual transaction patterns"
+    ],
+    "alerts_history": [
+      "Sanctions list match",
+      "PEP connection"
+    ],
+    "missing_documents": [
+      "Bank statements",
+      "Address proof"
+    ],
+    "recommended_documents": [
+      "Bank statements",
+      "Address proof",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-05-08. Pending document verification.",
+    "id_proof": "Passport_4784088",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_91807",
+    "last_email_sent": "2024-12-10",
+    "customer_responses": "Partially responded",
+    "account_balance": 9954692,
+    "monthly_transactions": 157,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Bruce Flores",
+    "case_priority": "High",
+    "due_date": "2025-12-16"
+  },
+  {
+    "customer_id": "CUS138810",
+    "name": "Michael Weber",
+    "age": 32,
+    "nationality": "British",
+    "occupation": "Accountant",
+    "address": "2559 Margaret Cliff Apt. 811, North Williamland, SD 10749",
+    "customer_type": "Corporate",
+    "onboarding_date": "2020-05-11",
+    "last_kyc_date": "2023-09-04",
+    "pep_status": "No",
+    "risk_score": 70,
+    "risk_level": "High",
+    "transaction_flags": [
+      "High-value transactions",
+      "Unusual transaction patterns",
+      "Large cash deposits"
+    ],
+    "alerts_history": [
+      "Sanctions list match"
+    ],
+    "missing_documents": [
+      "Business registration",
+      "Source of funds declaration",
+      "Address proof",
+      "Bank statements"
+    ],
+    "recommended_documents": [
+      "Business registration",
+      "Source of funds declaration",
+      "Address proof",
+      "Bank statements"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-09-04. No issues found.",
+    "id_proof": "Passport_1176067",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_29983",
+    "last_email_sent": "2024-04-25",
+    "customer_responses": "No response yet",
+    "account_balance": 3841820,
+    "monthly_transactions": 157,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Sara Brown",
+    "case_priority": "Medium",
+    "due_date": "2025-12-08"
+  },
+  {
+    "customer_id": "CUS117775",
+    "name": "Michael Silva",
+    "age": 58,
+    "nationality": "American",
+    "occupation": "Real Estate Developer",
+    "address": "13773 Michael Parkway, Englishtown, OH 39569",
+    "customer_type": "Corporate",
+    "onboarding_date": "2016-07-28",
+    "last_kyc_date": "2021-07-05",
+    "pep_status": "No",
+    "risk_score": 37,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Multiple small deposits"
+    ],
+    "alerts_history": [
+      "PEP connection",
+      "High-risk jurisdiction"
+    ],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2021-07-05. Customer provided additional documentation.",
+    "id_proof": "Passport_2778158",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_95430",
+    "last_email_sent": "2024-10-30",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 9198177,
+    "monthly_transactions": 175,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Marco Case",
+    "case_priority": "Low",
+    "due_date": "2025-12-23"
+  },
+  {
+    "customer_id": "CUS782466",
+    "name": "Danny Trevino",
+    "age": 36,
+    "nationality": "British",
+    "occupation": "Software Engineer",
+    "address": "48882 Molina Locks Suite 138, Nguyentown, NH 88571",
+    "customer_type": "Retail",
+    "onboarding_date": "2020-11-27",
+    "last_kyc_date": "2022-08-05",
+    "pep_status": "No",
+    "risk_score": 71,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Transactions to high-risk countries",
+      "Structuring patterns detected"
+    ],
+    "alerts_history": [
+      "Adverse media"
+    ],
+    "missing_documents": [
+      "Income proof",
+      "Tax returns",
+      "Beneficial ownership details",
+      "Business registration"
+    ],
+    "recommended_documents": [
+      "Income proof",
+      "Tax returns",
+      "Beneficial ownership details",
+      "Business registration",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-08-05. Customer provided additional documentation.",
+    "id_proof": "Passport_1347570",
+    "address_proof": "Utility Bill",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-10-09",
+    "customer_responses": "Requested extension",
+    "account_balance": 2002602,
+    "monthly_transactions": 104,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Daniel Meyer",
+    "case_priority": "High",
+    "due_date": "2025-12-12"
+  },
+  {
+    "customer_id": "CUS488478",
+    "name": "Joseph Dixon",
+    "age": 34,
+    "nationality": "American",
+    "occupation": "Manager",
+    "address": "Unit 2069 Box 5866, DPO AE 83505",
+    "customer_type": "Corporate",
+    "onboarding_date": "2019-11-13",
+    "last_kyc_date": "2022-02-23",
+    "pep_status": "No",
+    "risk_score": 61,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Large cash deposits"
+    ],
+    "alerts_history": [
+      "AML screening hit"
+    ],
+    "missing_documents": [
+      "Business registration",
+      "Source of funds declaration",
+      "Updated ID proof"
+    ],
+    "recommended_documents": [
+      "Business registration",
+      "Source of funds declaration",
+      "Updated ID proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-02-23. Minor discrepancies resolved.",
+    "id_proof": "Passport_9950525",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_36403",
+    "last_email_sent": "2024-08-15",
+    "customer_responses": "No response yet",
+    "account_balance": 4274507,
+    "monthly_transactions": 115,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Timothy Anderson",
+    "case_priority": "Medium",
+    "due_date": "2025-12-03"
+  },
+  {
+    "customer_id": "CUS789427",
+    "name": "Courtney Atkinson",
+    "age": 36,
+    "nationality": "Canadian",
+    "occupation": "Software Engineer",
+    "address": "3799 David Vista, South Christopher, WV 62155",
+    "customer_type": "Retail",
+    "onboarding_date": "2015-02-03",
+    "last_kyc_date": "2021-06-17",
+    "pep_status": "No",
+    "risk_score": 78,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Transactions to high-risk countries",
+      "Multiple small deposits",
+      "Structuring patterns detected"
+    ],
+    "alerts_history": [
+      "PEP connection",
+      "AML screening hit",
+      "Adverse media"
+    ],
+    "missing_documents": [
+      "Updated ID proof",
+      "Source of funds declaration",
+      "Income proof"
+    ],
+    "recommended_documents": [
+      "Updated ID proof",
+      "Source of funds declaration",
+      "Income proof",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-06-17. Enhanced monitoring recommended.",
+    "id_proof": "Passport_2794015",
+    "address_proof": "Utility Bill",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-12-24",
+    "customer_responses": "Partially responded",
+    "account_balance": 5671248,
+    "monthly_transactions": 47,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Daniel Romero",
+    "case_priority": "High",
+    "due_date": "2025-12-06"
+  },
+  {
+    "customer_id": "CUS624610",
+    "name": "Hayden James",
+    "age": 65,
+    "nationality": "Singaporean",
+    "occupation": "Real Estate Developer",
+    "address": "3905 Michael Meadow Apt. 380, North Larry, SC 66891",
+    "customer_type": "Retail",
+    "onboarding_date": "2020-12-27",
+    "last_kyc_date": "2021-01-29",
+    "pep_status": "Yes",
+    "risk_score": 54,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Frequent international transfers",
+      "Round-number transactions"
+    ],
+    "alerts_history": [],
+    "missing_documents": [
+      "Updated ID proof",
+      "Address proof"
+    ],
+    "recommended_documents": [
+      "Updated ID proof",
+      "Address proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-01-29. Customer provided additional documentation.",
+    "id_proof": "Passport_3924526",
+    "address_proof": "Rental Agreement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-09-11",
+    "customer_responses": "No response yet",
+    "account_balance": 3829275,
+    "monthly_transactions": 134,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Christina Reyes",
+    "case_priority": "Medium",
+    "due_date": "2025-12-18"
+  },
+  {
+    "customer_id": "CUS477379",
+    "name": "Christina Camacho",
+    "age": 35,
+    "nationality": "Indian",
+    "occupation": "Teacher",
+    "address": "8020 Bennett Skyway, Kirstentown, HI 36751",
+    "customer_type": "Corporate",
+    "onboarding_date": "2015-04-07",
+    "last_kyc_date": "2021-11-27",
+    "pep_status": "No",
+    "risk_score": 54,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Unusual transaction patterns",
+      "Frequent international transfers"
+    ],
+    "alerts_history": [],
+    "missing_documents": [
+      "Tax returns"
+    ],
+    "recommended_documents": [
+      "Tax returns"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-11-27. Pending document verification.",
+    "id_proof": "Passport_4019517",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_46497",
+    "last_email_sent": "2024-01-09",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 2536881,
+    "monthly_transactions": 98,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Kristine Walker",
+    "case_priority": "Medium",
+    "due_date": "2025-12-03"
+  },
+  {
+    "customer_id": "CUS922018",
+    "name": "Charles Rhodes",
+    "age": 41,
+    "nationality": "British",
+    "occupation": "Healthcare Provider",
+    "address": "89217 Figueroa Rapid, South Joeland, MO 70961",
+    "customer_type": "Corporate",
+    "onboarding_date": "2019-08-06",
+    "last_kyc_date": "2023-11-02",
+    "pep_status": "No",
+    "risk_score": 41,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Transactions to high-risk countries",
+      "High-value transactions",
+      "Structuring patterns detected"
+    ],
+    "alerts_history": [
+      "High-risk jurisdiction",
+      "PEP connection"
+    ],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2023-11-02. Pending document verification.",
+    "id_proof": "Passport_8242726",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_76839",
+    "last_email_sent": "2024-02-25",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 4679098,
+    "monthly_transactions": 40,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Antonio Mendoza",
+    "case_priority": "Medium",
+    "due_date": "2025-12-24"
+  },
+  {
+    "customer_id": "CUS333467",
+    "name": "Julie Meyer",
+    "age": 68,
+    "nationality": "Canadian",
+    "occupation": "Manufacturing Business",
+    "address": "482 Gutierrez Creek Suite 817, East Brianberg, WY 62533",
+    "customer_type": "Corporate",
+    "onboarding_date": "2018-06-24",
+    "last_kyc_date": "2022-11-15",
+    "pep_status": "No",
+    "risk_score": 76,
+    "risk_level": "High",
+    "transaction_flags": [],
+    "alerts_history": [
+      "Adverse media"
+    ],
+    "missing_documents": [
+      "Source of funds declaration",
+      "Business registration"
+    ],
+    "recommended_documents": [
+      "Source of funds declaration",
+      "Business registration",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-11-15. Enhanced monitoring recommended.",
+    "id_proof": "Passport_8341532",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_50836",
+    "last_email_sent": "2024-02-29",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 2474290,
+    "monthly_transactions": 153,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Amanda Foster",
+    "case_priority": "High",
+    "due_date": "2025-12-22"
+  },
+  {
+    "customer_id": "CUS294486",
+    "name": "Michelle Banks",
+    "age": 70,
+    "nationality": "British",
+    "occupation": "Real Estate Developer",
+    "address": "945 Fox Greens, Port Juanstad, LA 58696",
+    "customer_type": "Retail",
+    "onboarding_date": "2017-02-15",
+    "last_kyc_date": "2021-08-16",
+    "pep_status": "No",
+    "risk_score": 57,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Large cash deposits",
+      "Structuring patterns detected",
+      "High-value transactions"
+    ],
+    "alerts_history": [
+      "Sanctions list match",
+      "PEP connection"
+    ],
+    "missing_documents": [
+      "Business registration",
+      "Beneficial ownership details",
+      "Source of funds declaration",
+      "Tax returns"
+    ],
+    "recommended_documents": [
+      "Business registration",
+      "Beneficial ownership details",
+      "Source of funds declaration",
+      "Tax returns"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-08-16. No issues found.",
+    "id_proof": "Passport_8352237",
+    "address_proof": "Bank Statement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-03-09",
+    "customer_responses": "No response yet",
+    "account_balance": 1631230,
+    "monthly_transactions": 158,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Stephanie Baker",
+    "case_priority": "Medium",
+    "due_date": "2025-12-20"
+  },
+  {
+    "customer_id": "CUS332217",
+    "name": "Alicia Pennington",
+    "age": 62,
+    "nationality": "American",
+    "occupation": "Trader",
+    "address": "USS Wong, FPO AE 20176",
+    "customer_type": "Retail",
+    "onboarding_date": "2020-12-03",
+    "last_kyc_date": "2023-11-25",
+    "pep_status": "No",
+    "risk_score": 53,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Multiple small deposits",
+      "Round-number transactions",
+      "Large cash deposits"
+    ],
+    "alerts_history": [
+      "Unusual activity pattern",
+      "AML screening hit"
+    ],
+    "missing_documents": [
+      "Source of funds declaration",
+      "Income proof",
+      "Bank statements"
+    ],
+    "recommended_documents": [
+      "Source of funds declaration",
+      "Income proof",
+      "Bank statements"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-11-25. Minor discrepancies resolved.",
+    "id_proof": "Passport_2773153",
+    "address_proof": "Utility Bill",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-05-12",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 3665269,
+    "monthly_transactions": 29,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Linda Ochoa",
+    "case_priority": "Medium",
+    "due_date": "2025-12-15"
+  },
+  {
+    "customer_id": "CUS842782",
+    "name": "Angela Hoffman",
+    "age": 38,
+    "nationality": "Singaporean",
+    "occupation": "Import/Export Business",
+    "address": "Unit 6767 Box 0191, DPO AA 48855",
+    "customer_type": "Retail",
+    "onboarding_date": "2019-06-26",
+    "last_kyc_date": "2021-12-19",
+    "pep_status": "No",
+    "risk_score": 55,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Frequent international transfers",
+      "Structuring patterns detected"
+    ],
+    "alerts_history": [
+      "Adverse media"
+    ],
+    "missing_documents": [
+      "Business registration",
+      "Updated ID proof"
+    ],
+    "recommended_documents": [
+      "Business registration",
+      "Updated ID proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-12-19. Pending document verification.",
+    "id_proof": "Passport_8838879",
+    "address_proof": "Utility Bill",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-12-21",
+    "customer_responses": "Requested extension",
+    "account_balance": 2862599,
+    "monthly_transactions": 30,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Michael Valentine",
+    "case_priority": "Medium",
+    "due_date": "2025-12-03"
+  },
+  {
+    "customer_id": "CUS402520",
+    "name": "Tammy Roberts",
+    "age": 39,
+    "nationality": "Singaporean",
+    "occupation": "Accountant",
+    "address": "15614 Richard Plaza Apt. 485, New Brianna, NH 31092",
+    "customer_type": "SME",
+    "onboarding_date": "2015-11-02",
+    "last_kyc_date": "2023-12-05",
+    "pep_status": "No",
+    "risk_score": 78,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Frequent international transfers"
+    ],
+    "alerts_history": [
+      "PEP connection",
+      "High-risk jurisdiction",
+      "Unusual activity pattern"
+    ],
+    "missing_documents": [
+      "Beneficial ownership details",
+      "Income proof"
+    ],
+    "recommended_documents": [
+      "Beneficial ownership details",
+      "Income proof",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-12-05. Customer provided additional documentation.",
+    "id_proof": "Passport_1441942",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_64576",
+    "last_email_sent": "2024-01-23",
+    "customer_responses": "Requested extension",
+    "account_balance": 548761,
+    "monthly_transactions": 130,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Charles Reed",
+    "case_priority": "High",
+    "due_date": "2025-12-20"
+  },
+  {
+    "customer_id": "CUS735991",
+    "name": "Joseph Owens",
+    "age": 44,
+    "nationality": "Singaporean",
+    "occupation": "Manufacturing Business",
+    "address": "701 Sharon Corners, Ericfort, RI 13121",
+    "customer_type": "SME",
+    "onboarding_date": "2020-01-01",
+    "last_kyc_date": "2023-04-10",
+    "pep_status": "No",
+    "risk_score": 44,
+    "risk_level": "Medium",
+    "transaction_flags": [],
+    "alerts_history": [
+      "Sanctions list match",
+      "PEP connection"
+    ],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2023-04-10. Enhanced monitoring recommended.",
+    "id_proof": "Passport_2893272",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_28877",
+    "last_email_sent": "2024-12-18",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 9454628,
+    "monthly_transactions": 8,
+    "case_status": "Pending Review",
+    "assigned_analyst": "William Davis",
+    "case_priority": "Medium",
+    "due_date": "2025-12-20"
+  },
+  {
+    "customer_id": "CUS575201",
+    "name": "Mikayla Oliver",
+    "age": 31,
+    "nationality": "Australian",
+    "occupation": "IT Services",
+    "address": "24985 Amanda Canyon Apt. 355, New Jameschester, IL 11450",
+    "customer_type": "Corporate",
+    "onboarding_date": "2016-04-08",
+    "last_kyc_date": "2022-05-12",
+    "pep_status": "Yes",
+    "risk_score": 85,
+    "risk_level": "Critical",
+    "transaction_flags": [
+      "Unusual transaction patterns",
+      "Round-number transactions",
+      "Large cash deposits"
+    ],
+    "alerts_history": [
+      "AML screening hit",
+      "Adverse media",
+      "High-risk jurisdiction"
+    ],
+    "missing_documents": [
+      "Beneficial ownership details"
+    ],
+    "recommended_documents": [
+      "Beneficial ownership details",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-05-12. No issues found.",
+    "id_proof": "Passport_5546850",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_21875",
+    "last_email_sent": "2024-05-23",
+    "customer_responses": "Partially responded",
+    "account_balance": 5904468,
+    "monthly_transactions": 135,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Jamie Dunn",
+    "case_priority": "High",
+    "due_date": "2025-12-11"
+  },
+  {
+    "customer_id": "CUS233569",
+    "name": "Theodore Jackson",
+    "age": 67,
+    "nationality": "Indian",
+    "occupation": "Healthcare Provider",
+    "address": "768 Brandon Street Suite 922, New Jeremy, GA 44061",
+    "customer_type": "Corporate",
+    "onboarding_date": "2018-11-28",
+    "last_kyc_date": "2021-06-04",
+    "pep_status": "No",
+    "risk_score": 30,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Transactions to high-risk countries"
+    ],
+    "alerts_history": [
+      "High-risk jurisdiction"
+    ],
+    "missing_documents": [
+      "Income proof",
+      "Beneficial ownership details"
+    ],
+    "recommended_documents": [
+      "Income proof",
+      "Beneficial ownership details"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-06-04. Customer provided additional documentation.",
+    "id_proof": "Passport_3059205",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_83873",
+    "last_email_sent": "2024-12-23",
+    "customer_responses": "Requested extension",
+    "account_balance": 4086118,
+    "monthly_transactions": 111,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Kathy Calderon",
+    "case_priority": "Low",
+    "due_date": "2025-12-11"
+  },
+  {
+    "customer_id": "CUS870094",
+    "name": "Glenn Frey",
+    "age": 69,
+    "nationality": "Canadian",
+    "occupation": "Manufacturing Business",
+    "address": "54027 Parks Stream Apt. 012, Lindamouth, CO 76994",
+    "customer_type": "SME",
+    "onboarding_date": "2020-09-23",
+    "last_kyc_date": "2021-12-24",
+    "pep_status": "No",
+    "risk_score": 23,
+    "risk_level": "Low",
+    "transaction_flags": [],
+    "alerts_history": [],
+    "missing_documents": [
+      "Beneficial ownership details"
+    ],
+    "recommended_documents": [
+      "Beneficial ownership details"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-12-24. Minor discrepancies resolved.",
+    "id_proof": "Passport_1533208",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_88652",
+    "last_email_sent": "2024-10-27",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 3423103,
+    "monthly_transactions": 84,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Richard Allen",
+    "case_priority": "Low",
+    "due_date": "2025-12-13"
+  },
+  {
+    "customer_id": "CUS713896",
+    "name": "Holly Gross",
+    "age": 41,
+    "nationality": "Indian",
+    "occupation": "Lawyer",
+    "address": "89072 Joshua Valleys, North Heatherborough, AZ 36612",
+    "customer_type": "Retail",
+    "onboarding_date": "2018-07-30",
+    "last_kyc_date": "2023-01-04",
+    "pep_status": "No",
+    "risk_score": 30,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Structuring patterns detected"
+    ],
+    "alerts_history": [
+      "Unusual activity pattern",
+      "AML screening hit"
+    ],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2023-01-04. Minor discrepancies resolved.",
+    "id_proof": "Passport_1345170",
+    "address_proof": "Utility Bill",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-04-14",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 2670313,
+    "monthly_transactions": 179,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Gloria Francis",
+    "case_priority": "Low",
+    "due_date": "2025-12-14"
+  },
+  {
+    "customer_id": "CUS454601",
+    "name": "Louis Marshall",
+    "age": 35,
+    "nationality": "American",
+    "occupation": "Import/Export Business",
+    "address": "613 Hernandez Ferry Suite 842, Burnsland, MT 67743",
+    "customer_type": "SME",
+    "onboarding_date": "2018-03-28",
+    "last_kyc_date": "2022-08-19",
+    "pep_status": "No",
+    "risk_score": 56,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Multiple small deposits",
+      "Unusual transaction patterns"
+    ],
+    "alerts_history": [
+      "AML screening hit"
+    ],
+    "missing_documents": [
+      "Address proof",
+      "Income proof",
+      "Updated ID proof"
+    ],
+    "recommended_documents": [
+      "Address proof",
+      "Income proof",
+      "Updated ID proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-08-19. No issues found.",
+    "id_proof": "Passport_8875819",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_33978",
+    "last_email_sent": "2024-10-18",
+    "customer_responses": "No response yet",
+    "account_balance": 1741810,
+    "monthly_transactions": 45,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Anna Hester",
+    "case_priority": "Medium",
+    "due_date": "2025-12-18"
+  },
+  {
+    "customer_id": "CUS474931",
+    "name": "Shelby Perry",
+    "age": 39,
+    "nationality": "British",
+    "occupation": "IT Services",
+    "address": "1351 Colleen Island, Juliefurt, KS 85922",
+    "customer_type": "Corporate",
+    "onboarding_date": "2017-02-06",
+    "last_kyc_date": "2023-10-08",
+    "pep_status": "No",
+    "risk_score": 59,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "High-value transactions"
+    ],
+    "alerts_history": [],
+    "missing_documents": [
+      "Updated ID proof",
+      "Beneficial ownership details",
+      "Bank statements",
+      "Address proof"
+    ],
+    "recommended_documents": [
+      "Updated ID proof",
+      "Beneficial ownership details",
+      "Bank statements",
+      "Address proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-10-08. Customer provided additional documentation.",
+    "id_proof": "Passport_7522533",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_99440",
+    "last_email_sent": "2024-05-13",
+    "customer_responses": "No response yet",
+    "account_balance": 4812207,
+    "monthly_transactions": 100,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Michelle Brock",
+    "case_priority": "Medium",
+    "due_date": "2025-12-26"
+  },
+  {
+    "customer_id": "CUS910221",
+    "name": "Stephanie Gomez",
+    "age": 62,
+    "nationality": "Singaporean",
+    "occupation": "Consultant",
+    "address": "11774 Patterson Meadows Suite 097, Petersonshire, CT 42430",
+    "customer_type": "Retail",
+    "onboarding_date": "2020-02-01",
+    "last_kyc_date": "2022-04-27",
+    "pep_status": "No",
+    "risk_score": 52,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Unusual transaction patterns",
+      "Multiple small deposits",
+      "High-value transactions"
+    ],
+    "alerts_history": [],
+    "missing_documents": [
+      "Bank statements"
+    ],
+    "recommended_documents": [
+      "Bank statements"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-04-27. Enhanced monitoring recommended.",
+    "id_proof": "Passport_4991901",
+    "address_proof": "Utility Bill",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-09-12",
+    "customer_responses": "Requested extension",
+    "account_balance": 9652094,
+    "monthly_transactions": 96,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Charles Molina",
+    "case_priority": "Medium",
+    "due_date": "2025-12-07"
+  },
+  {
+    "customer_id": "CUS175371",
+    "name": "Maria Powell",
+    "age": 31,
+    "nationality": "American",
+    "occupation": "Software Engineer",
+    "address": "Unit 8262 Box 7145, DPO AA 83946",
+    "customer_type": "Corporate",
+    "onboarding_date": "2020-02-27",
+    "last_kyc_date": "2022-02-17",
+    "pep_status": "No",
+    "risk_score": 82,
+    "risk_level": "High",
+    "transaction_flags": [],
+    "alerts_history": [
+      "Unusual activity pattern",
+      "AML screening hit"
+    ],
+    "missing_documents": [
+      "Tax returns",
+      "Income proof"
+    ],
+    "recommended_documents": [
+      "Tax returns",
+      "Income proof",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-02-17. Minor discrepancies resolved.",
+    "id_proof": "Passport_2756569",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_24391",
+    "last_email_sent": "2024-01-07",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 5404327,
+    "monthly_transactions": 147,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Rebecca Butler",
+    "case_priority": "High",
+    "due_date": "2025-12-09"
+  },
+  {
+    "customer_id": "CUS820707",
+    "name": "Jillian Mcdonald",
+    "age": 47,
+    "nationality": "Singaporean",
+    "occupation": "Retail Shop Owner",
+    "address": "081 Randy Mission, West April, TX 37261",
+    "customer_type": "Corporate",
+    "onboarding_date": "2016-12-06",
+    "last_kyc_date": "2023-11-03",
+    "pep_status": "No",
+    "risk_score": 83,
+    "risk_level": "High",
+    "transaction_flags": [
+      "High-value transactions",
+      "Transactions to high-risk countries",
+      "Round-number transactions"
+    ],
+    "alerts_history": [
+      "Sanctions list match"
+    ],
+    "missing_documents": [
+      "Income proof"
+    ],
+    "recommended_documents": [
+      "Income proof",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-11-03. Pending document verification.",
+    "id_proof": "Passport_9687417",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_70944",
+    "last_email_sent": "2024-09-29",
+    "customer_responses": "No response yet",
+    "account_balance": 7243519,
+    "monthly_transactions": 138,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Sarah Peterson",
+    "case_priority": "High",
+    "due_date": "2025-12-21"
+  },
+  {
+    "customer_id": "CUS161329",
+    "name": "Lisa Haas",
+    "age": 68,
+    "nationality": "American",
+    "occupation": "IT Services",
+    "address": "1239 Watson Islands Apt. 657, Vincentville, NV 23290",
+    "customer_type": "Corporate",
+    "onboarding_date": "2018-12-06",
+    "last_kyc_date": "2022-09-18",
+    "pep_status": "No",
+    "risk_score": 78,
+    "risk_level": "High",
+    "transaction_flags": [],
+    "alerts_history": [
+      "PEP connection"
+    ],
+    "missing_documents": [
+      "Updated ID proof"
+    ],
+    "recommended_documents": [
+      "Updated ID proof",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-09-18. Enhanced monitoring recommended.",
+    "id_proof": "Passport_3725786",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_38643",
+    "last_email_sent": "2024-07-04",
+    "customer_responses": "Partially responded",
+    "account_balance": 8824604,
+    "monthly_transactions": 121,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Victoria Johnson",
+    "case_priority": "High",
+    "due_date": "2025-12-15"
+  },
+  {
+    "customer_id": "CUS546548",
+    "name": "Monique Lopez",
+    "age": 25,
+    "nationality": "Australian",
+    "occupation": "Manufacturing Business",
+    "address": "54757 Lisa Light Apt. 692, New Donaldstad, PA 12651",
+    "customer_type": "Retail",
+    "onboarding_date": "2019-12-11",
+    "last_kyc_date": "2022-06-06",
+    "pep_status": "No",
+    "risk_score": 58,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Round-number transactions",
+      "Frequent international transfers",
+      "High-value transactions"
+    ],
+    "alerts_history": [
+      "Adverse media",
+      "Unusual activity pattern"
+    ],
+    "missing_documents": [
+      "Business registration"
+    ],
+    "recommended_documents": [
+      "Business registration"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-06-06. Pending document verification.",
+    "id_proof": "Passport_1597484",
+    "address_proof": "Bank Statement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-11-03",
+    "customer_responses": "Requested extension",
+    "account_balance": 226982,
+    "monthly_transactions": 140,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Beth Wilkins",
+    "case_priority": "Medium",
+    "due_date": "2025-12-23"
+  },
+  {
+    "customer_id": "CUS316404",
+    "name": "Bonnie Johnson",
+    "age": 30,
+    "nationality": "Singaporean",
+    "occupation": "Doctor",
+    "address": "USS Hunt, FPO AA 67471",
+    "customer_type": "Corporate",
+    "onboarding_date": "2015-06-10",
+    "last_kyc_date": "2022-08-24",
+    "pep_status": "No",
+    "risk_score": 45,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Transactions to high-risk countries"
+    ],
+    "alerts_history": [
+      "Adverse media",
+      "PEP connection"
+    ],
+    "missing_documents": [
+      "Business registration"
+    ],
+    "recommended_documents": [
+      "Business registration"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-08-24. No issues found.",
+    "id_proof": "Passport_9949318",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_38205",
+    "last_email_sent": "2024-03-09",
+    "customer_responses": "Requested extension",
+    "account_balance": 9741599,
+    "monthly_transactions": 194,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Carlos Kim",
+    "case_priority": "Medium",
+    "due_date": "2025-12-24"
+  },
+  {
+    "customer_id": "CUS610067",
+    "name": "Carol Marks MD",
+    "age": 40,
+    "nationality": "Singaporean",
+    "occupation": "Healthcare Provider",
+    "address": "88509 Valenzuela Roads Suite 728, Charlesmouth, NV 78282",
+    "customer_type": "SME",
+    "onboarding_date": "2019-01-31",
+    "last_kyc_date": "2022-05-15",
+    "pep_status": "No",
+    "risk_score": 38,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Structuring patterns detected"
+    ],
+    "alerts_history": [],
+    "missing_documents": [
+      "Source of funds declaration"
+    ],
+    "recommended_documents": [
+      "Source of funds declaration"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-05-15. Enhanced monitoring recommended.",
+    "id_proof": "Passport_2985202",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_60278",
+    "last_email_sent": "2024-04-22",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 4892266,
+    "monthly_transactions": 45,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Jose Turner",
+    "case_priority": "Low",
+    "due_date": "2025-12-06"
+  },
+  {
+    "customer_id": "CUS295541",
+    "name": "Mrs. Christina Reese",
+    "age": 41,
+    "nationality": "British",
+    "occupation": "Accountant",
+    "address": "49963 Sherry Expressway Apt. 606, Michaelside, NH 57271",
+    "customer_type": "SME",
+    "onboarding_date": "2019-05-19",
+    "last_kyc_date": "2023-10-03",
+    "pep_status": "No",
+    "risk_score": 35,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "High-value transactions"
+    ],
+    "alerts_history": [
+      "PEP connection"
+    ],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2023-10-03. Enhanced monitoring recommended.",
+    "id_proof": "Passport_5522256",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_20778",
+    "last_email_sent": "2024-10-22",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 2532756,
+    "monthly_transactions": 81,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Melanie Reed",
+    "case_priority": "Low",
+    "due_date": "2025-12-18"
+  },
+  {
+    "customer_id": "CUS769018",
+    "name": "Anthony Smith",
+    "age": 32,
+    "nationality": "Singaporean",
+    "occupation": "Real Estate Developer",
+    "address": "PSC 8671, Box 9113, APO AP 21358",
+    "customer_type": "SME",
+    "onboarding_date": "2015-05-31",
+    "last_kyc_date": "2022-01-02",
+    "pep_status": "No",
+    "risk_score": 36,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "High-value transactions"
+    ],
+    "alerts_history": [
+      "Adverse media"
+    ],
+    "missing_documents": [
+      "Tax returns"
+    ],
+    "recommended_documents": [
+      "Tax returns"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-01-02. Pending document verification.",
+    "id_proof": "Passport_4659261",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_69401",
+    "last_email_sent": "2024-01-10",
+    "customer_responses": "Requested extension",
+    "account_balance": 3500154,
+    "monthly_transactions": 6,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Melissa Massey",
+    "case_priority": "Low",
+    "due_date": "2025-12-04"
+  },
+  {
+    "customer_id": "CUS347097",
+    "name": "Renee Jordan",
+    "age": 60,
+    "nationality": "British",
+    "occupation": "Real Estate Developer",
+    "address": "59397 Lee Unions, Jamesshire, PR 37837",
+    "customer_type": "Retail",
+    "onboarding_date": "2015-02-25",
+    "last_kyc_date": "2022-03-12",
+    "pep_status": "Yes",
+    "risk_score": 79,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Unusual transaction patterns",
+      "Multiple small deposits",
+      "Transactions to high-risk countries"
+    ],
+    "alerts_history": [
+      "Adverse media",
+      "Unusual activity pattern",
+      "PEP connection"
+    ],
+    "missing_documents": [
+      "Business registration",
+      "Source of funds declaration",
+      "Beneficial ownership details"
+    ],
+    "recommended_documents": [
+      "Business registration",
+      "Source of funds declaration",
+      "Beneficial ownership details",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-03-12. Enhanced monitoring recommended.",
+    "id_proof": "Passport_7031078",
+    "address_proof": "Rental Agreement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-12-15",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 7945797,
+    "monthly_transactions": 193,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Dr. Joe Smith",
+    "case_priority": "High",
+    "due_date": "2025-12-27"
+  },
+  {
+    "customer_id": "CUS610411",
+    "name": "Alvin Combs",
+    "age": 66,
+    "nationality": "British",
+    "occupation": "Teacher",
+    "address": "431 Kim Manors Apt. 955, Dakotastad, NJ 31110",
+    "customer_type": "SME",
+    "onboarding_date": "2020-01-10",
+    "last_kyc_date": "2021-04-23",
+    "pep_status": "No",
+    "risk_score": 74,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Transactions to high-risk countries",
+      "Unusual transaction patterns"
+    ],
+    "alerts_history": [
+      "Sanctions list match",
+      "High-risk jurisdiction"
+    ],
+    "missing_documents": [
+      "Business registration",
+      "Updated ID proof",
+      "Tax returns"
+    ],
+    "recommended_documents": [
+      "Business registration",
+      "Updated ID proof",
+      "Tax returns",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-04-23. No issues found.",
+    "id_proof": "Passport_4362114",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_71633",
+    "last_email_sent": "2024-01-25",
+    "customer_responses": "No response yet",
+    "account_balance": 4902504,
+    "monthly_transactions": 53,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Dana Larson",
+    "case_priority": "High",
+    "due_date": "2025-12-10"
+  },
+  {
+    "customer_id": "CUS871233",
+    "name": "Jason Luna",
+    "age": 25,
+    "nationality": "Canadian",
+    "occupation": "Lawyer",
+    "address": "5880 Thomas Union, Sextonmouth, GU 52267",
+    "customer_type": "SME",
+    "onboarding_date": "2017-01-30",
+    "last_kyc_date": "2021-07-10",
+    "pep_status": "No",
+    "risk_score": 67,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Structuring patterns detected"
+    ],
+    "alerts_history": [
+      "AML screening hit"
+    ],
+    "missing_documents": [
+      "Income proof",
+      "Updated ID proof",
+      "Beneficial ownership details"
+    ],
+    "recommended_documents": [
+      "Income proof",
+      "Updated ID proof",
+      "Beneficial ownership details"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-07-10. Pending document verification.",
+    "id_proof": "Passport_2796209",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_23439",
+    "last_email_sent": "2024-02-07",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 178391,
+    "monthly_transactions": 45,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Kari Mitchell",
+    "case_priority": "Medium",
+    "due_date": "2025-12-04"
+  },
+  {
+    "customer_id": "CUS945999",
+    "name": "Charles Harris",
+    "age": 52,
+    "nationality": "British",
+    "occupation": "Entrepreneur",
+    "address": "272 Evan Cliff Suite 318, Port William, MN 03730",
+    "customer_type": "Corporate",
+    "onboarding_date": "2020-08-14",
+    "last_kyc_date": "2023-12-29",
+    "pep_status": "No",
+    "risk_score": 41,
+    "risk_level": "Medium",
+    "transaction_flags": [],
+    "alerts_history": [],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2023-12-29. No issues found.",
+    "id_proof": "Passport_9222425",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_34989",
+    "last_email_sent": "2024-08-02",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 1812289,
+    "monthly_transactions": 192,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Miranda Hill",
+    "case_priority": "Medium",
+    "due_date": "2025-12-10"
+  },
+  {
+    "customer_id": "CUS232988",
+    "name": "Christopher Edwards",
+    "age": 32,
+    "nationality": "Australian",
+    "occupation": "Doctor",
+    "address": "937 Christian Road, Port Michael, WI 95462",
+    "customer_type": "SME",
+    "onboarding_date": "2019-03-22",
+    "last_kyc_date": "2021-07-14",
+    "pep_status": "No",
+    "risk_score": 51,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Structuring patterns detected",
+      "Unusual transaction patterns"
+    ],
+    "alerts_history": [
+      "High-risk jurisdiction",
+      "AML screening hit"
+    ],
+    "missing_documents": [
+      "Address proof"
+    ],
+    "recommended_documents": [
+      "Address proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-07-14. Customer provided additional documentation.",
+    "id_proof": "Passport_4687209",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_97148",
+    "last_email_sent": "2024-12-10",
+    "customer_responses": "Requested extension",
+    "account_balance": 234341,
+    "monthly_transactions": 28,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Laurie Sherman",
+    "case_priority": "Medium",
+    "due_date": "2025-12-26"
+  },
+  {
+    "customer_id": "CUS719686",
+    "name": "Troy Franklin",
+    "age": 58,
+    "nationality": "Canadian",
+    "occupation": "Accountant",
+    "address": "2422 Matthew Rapid Apt. 536, Philipton, VT 06945",
+    "customer_type": "Corporate",
+    "onboarding_date": "2018-04-01",
+    "last_kyc_date": "2023-08-29",
+    "pep_status": "No",
+    "risk_score": 54,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Unusual transaction patterns",
+      "Frequent international transfers"
+    ],
+    "alerts_history": [
+      "AML screening hit",
+      "Sanctions list match"
+    ],
+    "missing_documents": [
+      "Address proof",
+      "Business registration"
+    ],
+    "recommended_documents": [
+      "Address proof",
+      "Business registration"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-08-29. No issues found.",
+    "id_proof": "Passport_5601616",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_63937",
+    "last_email_sent": "2024-11-29",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 9334033,
+    "monthly_transactions": 109,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Michael Mills",
+    "case_priority": "Medium",
+    "due_date": "2025-12-12"
+  },
+  {
+    "customer_id": "CUS845666",
+    "name": "Alexander Hunt",
+    "age": 70,
+    "nationality": "British",
+    "occupation": "Teacher",
+    "address": "10941 Warren Trace Apt. 058, East Joshuaview, RI 97441",
+    "customer_type": "SME",
+    "onboarding_date": "2016-03-31",
+    "last_kyc_date": "2022-08-11",
+    "pep_status": "No",
+    "risk_score": 37,
+    "risk_level": "Medium",
+    "transaction_flags": [],
+    "alerts_history": [
+      "AML screening hit",
+      "Unusual activity pattern"
+    ],
+    "missing_documents": [
+      "Source of funds declaration",
+      "Address proof"
+    ],
+    "recommended_documents": [
+      "Source of funds declaration",
+      "Address proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-08-11. Enhanced monitoring recommended.",
+    "id_proof": "Passport_9190156",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_38084",
+    "last_email_sent": "2024-06-10",
+    "customer_responses": "Partially responded",
+    "account_balance": 1430659,
+    "monthly_transactions": 103,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Leah Lopez",
+    "case_priority": "Low",
+    "due_date": "2025-12-13"
+  },
+  {
+    "customer_id": "CUS130807",
+    "name": "Jesse Smith",
+    "age": 30,
+    "nationality": "Indian",
+    "occupation": "Retail Shop Owner",
+    "address": "833 Bonnie Light, Shepardville, GA 56238",
+    "customer_type": "Retail",
+    "onboarding_date": "2018-04-20",
+    "last_kyc_date": "2022-12-04",
+    "pep_status": "No",
+    "risk_score": 54,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "High-value transactions",
+      "Transactions to high-risk countries"
+    ],
+    "alerts_history": [],
+    "missing_documents": [
+      "Updated ID proof",
+      "Business registration"
+    ],
+    "recommended_documents": [
+      "Updated ID proof",
+      "Business registration"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-12-04. Customer provided additional documentation.",
+    "id_proof": "Passport_9836483",
+    "address_proof": "Rental Agreement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-10-09",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 2231644,
+    "monthly_transactions": 163,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Tamara Clark",
+    "case_priority": "Medium",
+    "due_date": "2025-12-27"
+  },
+  {
+    "customer_id": "CUS838682",
+    "name": "Kimberly Clark",
+    "age": 52,
+    "nationality": "British",
+    "occupation": "Healthcare Provider",
+    "address": "0141 Buckley Extension, Angelaberg, CO 24106",
+    "customer_type": "Corporate",
+    "onboarding_date": "2018-03-26",
+    "last_kyc_date": "2021-04-09",
+    "pep_status": "No",
+    "risk_score": 41,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Unusual transaction patterns"
+    ],
+    "alerts_history": [
+      "Adverse media",
+      "High-risk jurisdiction"
+    ],
+    "missing_documents": [
+      "Beneficial ownership details"
+    ],
+    "recommended_documents": [
+      "Beneficial ownership details"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-04-09. No issues found.",
+    "id_proof": "Passport_3939439",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_61186",
+    "last_email_sent": "2024-06-23",
+    "customer_responses": "Partially responded",
+    "account_balance": 8824123,
+    "monthly_transactions": 191,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Natasha White",
+    "case_priority": "Medium",
+    "due_date": "2025-12-02"
+  },
+  {
+    "customer_id": "CUS844379",
+    "name": "Julie Armstrong",
+    "age": 70,
+    "nationality": "American",
+    "occupation": "Entrepreneur",
+    "address": "9358 Jonathan Vista Suite 743, East Grace, WV 61308",
+    "customer_type": "Retail",
+    "onboarding_date": "2015-05-02",
+    "last_kyc_date": "2023-06-26",
+    "pep_status": "No",
+    "risk_score": 37,
+    "risk_level": "Medium",
+    "transaction_flags": [],
+    "alerts_history": [],
+    "missing_documents": [
+      "Address proof",
+      "Source of funds declaration"
+    ],
+    "recommended_documents": [
+      "Address proof",
+      "Source of funds declaration"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-06-26. Pending document verification.",
+    "id_proof": "Passport_2851680",
+    "address_proof": "Bank Statement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-01-11",
+    "customer_responses": "No response yet",
+    "account_balance": 5640621,
+    "monthly_transactions": 14,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Dustin Wright",
+    "case_priority": "Low",
+    "due_date": "2025-12-25"
+  },
+  {
+    "customer_id": "CUS975532",
+    "name": "Kevin Kim",
+    "age": 64,
+    "nationality": "Singaporean",
+    "occupation": "Entrepreneur",
+    "address": "USNS Weaver, FPO AE 02671",
+    "customer_type": "Corporate",
+    "onboarding_date": "2016-10-03",
+    "last_kyc_date": "2023-12-04",
+    "pep_status": "No",
+    "risk_score": 45,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Structuring patterns detected"
+    ],
+    "alerts_history": [
+      "AML screening hit"
+    ],
+    "missing_documents": [
+      "Tax returns",
+      "Income proof"
+    ],
+    "recommended_documents": [
+      "Tax returns",
+      "Income proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-12-04. Minor discrepancies resolved.",
+    "id_proof": "Passport_7030759",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_44586",
+    "last_email_sent": "2024-10-22",
+    "customer_responses": "Requested extension",
+    "account_balance": 2342948,
+    "monthly_transactions": 13,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Michele Thomas",
+    "case_priority": "Medium",
+    "due_date": "2025-12-27"
+  },
+  {
+    "customer_id": "CUS666856",
+    "name": "Kimberly Zimmerman",
+    "age": 47,
+    "nationality": "American",
+    "occupation": "Retail Shop Owner",
+    "address": "572 Garner Squares Apt. 533, Williamsonville, WI 72448",
+    "customer_type": "Retail",
+    "onboarding_date": "2020-06-16",
+    "last_kyc_date": "2023-09-29",
+    "pep_status": "No",
+    "risk_score": 28,
+    "risk_level": "Low",
+    "transaction_flags": [],
+    "alerts_history": [],
+    "missing_documents": [
+      "Beneficial ownership details",
+      "Income proof"
+    ],
+    "recommended_documents": [
+      "Beneficial ownership details",
+      "Income proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2023-09-29. Enhanced monitoring recommended.",
+    "id_proof": "Passport_6100572",
+    "address_proof": "Utility Bill",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-12-17",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 5829579,
+    "monthly_transactions": 79,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Karl Vance",
+    "case_priority": "Low",
+    "due_date": "2025-12-02"
+  },
+  {
+    "customer_id": "CUS375118",
+    "name": "Wendy Gonzalez",
+    "age": 32,
+    "nationality": "Indian",
+    "occupation": "Lawyer",
+    "address": "7043 Swanson Rapids, Port Larry, PR 19161",
+    "customer_type": "Corporate",
+    "onboarding_date": "2018-10-06",
+    "last_kyc_date": "2021-12-06",
+    "pep_status": "No",
+    "risk_score": 83,
+    "risk_level": "High",
+    "transaction_flags": [],
+    "alerts_history": [
+      "AML screening hit",
+      "Unusual activity pattern",
+      "PEP connection"
+    ],
+    "missing_documents": [
+      "Beneficial ownership details",
+      "Tax returns"
+    ],
+    "recommended_documents": [
+      "Beneficial ownership details",
+      "Tax returns",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-12-06. Minor discrepancies resolved.",
+    "id_proof": "Passport_1847292",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_82506",
+    "last_email_sent": "2024-06-17",
+    "customer_responses": "Partially responded",
+    "account_balance": 4936880,
+    "monthly_transactions": 95,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Mr. Arthur Wilkins MD",
+    "case_priority": "High",
+    "due_date": "2025-12-02"
+  },
+  {
+    "customer_id": "CUS108142",
+    "name": "Jordan Curtis",
+    "age": 37,
+    "nationality": "Canadian",
+    "occupation": "Doctor",
+    "address": "981 Lucas Lock Apt. 856, West Dariusborough, FL 40522",
+    "customer_type": "Corporate",
+    "onboarding_date": "2020-06-10",
+    "last_kyc_date": "2021-06-20",
+    "pep_status": "No",
+    "risk_score": 75,
+    "risk_level": "High",
+    "transaction_flags": [
+      "Unusual transaction patterns",
+      "High-value transactions",
+      "Multiple small deposits"
+    ],
+    "alerts_history": [
+      "Adverse media"
+    ],
+    "missing_documents": [
+      "Updated ID proof",
+      "Address proof",
+      "Tax returns"
+    ],
+    "recommended_documents": [
+      "Updated ID proof",
+      "Address proof",
+      "Tax returns",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-06-20. Customer provided additional documentation.",
+    "id_proof": "Passport_3518657",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_14487",
+    "last_email_sent": "2024-04-09",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 6119888,
+    "monthly_transactions": 115,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Michael Mccormick",
+    "case_priority": "High",
+    "due_date": "2025-12-13"
+  },
+  {
+    "customer_id": "CUS423106",
+    "name": "Jessica Steele",
+    "age": 68,
+    "nationality": "Singaporean",
+    "occupation": "Healthcare Provider",
+    "address": "28601 Buchanan Keys, Lake Michelle, NE 39135",
+    "customer_type": "Retail",
+    "onboarding_date": "2016-06-15",
+    "last_kyc_date": "2021-07-31",
+    "pep_status": "No",
+    "risk_score": 29,
+    "risk_level": "Low",
+    "transaction_flags": [],
+    "alerts_history": [],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2021-07-31. No issues found.",
+    "id_proof": "Passport_8801431",
+    "address_proof": "Rental Agreement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-02-08",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 4324334,
+    "monthly_transactions": 31,
+    "case_status": "Pending Review",
+    "assigned_analyst": "James Glenn",
+    "case_priority": "Low",
+    "due_date": "2025-12-23"
+  },
+  {
+    "customer_id": "CUS598812",
+    "name": "John Garcia",
+    "age": 36,
+    "nationality": "Indian",
+    "occupation": "Manufacturing Business",
+    "address": "017 Julie Ridge Suite 302, Haroldburgh, AL 21519",
+    "customer_type": "Corporate",
+    "onboarding_date": "2020-08-24",
+    "last_kyc_date": "2021-11-03",
+    "pep_status": "No",
+    "risk_score": 86,
+    "risk_level": "Critical",
+    "transaction_flags": [
+      "Unusual transaction patterns",
+      "Transactions to high-risk countries"
+    ],
+    "alerts_history": [
+      "Unusual activity pattern",
+      "AML screening hit"
+    ],
+    "missing_documents": [
+      "Beneficial ownership details",
+      "Business registration",
+      "Income proof",
+      "Source of funds declaration"
+    ],
+    "recommended_documents": [
+      "Beneficial ownership details",
+      "Business registration",
+      "Income proof",
+      "Source of funds declaration",
+      "Enhanced due diligence report"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-11-03. Pending document verification.",
+    "id_proof": "Passport_5573418",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_15658",
+    "last_email_sent": "2024-08-13",
+    "customer_responses": "No response yet",
+    "account_balance": 1413034,
+    "monthly_transactions": 99,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Denise Marquez",
+    "case_priority": "High",
+    "due_date": "2025-12-10"
+  },
+  {
+    "customer_id": "CUS586252",
+    "name": "Thomas Cruz",
+    "age": 30,
+    "nationality": "Australian",
+    "occupation": "Entrepreneur",
+    "address": "02665 Aaron Parkway Apt. 549, South Brianmouth, IA 88189",
+    "customer_type": "Retail",
+    "onboarding_date": "2015-09-06",
+    "last_kyc_date": "2021-08-11",
+    "pep_status": "No",
+    "risk_score": 22,
+    "risk_level": "Low",
+    "transaction_flags": [],
+    "alerts_history": [],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2021-08-11. Enhanced monitoring recommended.",
+    "id_proof": "Passport_1417129",
+    "address_proof": "Rental Agreement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-08-25",
+    "customer_responses": "No response yet",
+    "account_balance": 7964065,
+    "monthly_transactions": 156,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Gregory Brown",
+    "case_priority": "Low",
+    "due_date": "2025-12-25"
+  },
+  {
+    "customer_id": "CUS278898",
+    "name": "Tamara Hubbard",
+    "age": 64,
+    "nationality": "American",
+    "occupation": "IT Services",
+    "address": "646 Matthew Prairie Apt. 766, Sheltonberg, IA 17246",
+    "customer_type": "Corporate",
+    "onboarding_date": "2016-03-02",
+    "last_kyc_date": "2021-08-21",
+    "pep_status": "No",
+    "risk_score": 49,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Round-number transactions",
+      "Multiple small deposits"
+    ],
+    "alerts_history": [
+      "Unusual activity pattern"
+    ],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2021-08-21. Pending document verification.",
+    "id_proof": "Passport_3030529",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_50929",
+    "last_email_sent": "2024-05-19",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 9824409,
+    "monthly_transactions": 70,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Lisa Mcgee",
+    "case_priority": "Medium",
+    "due_date": "2025-12-15"
+  },
+  {
+    "customer_id": "CUS902537",
+    "name": "Aaron Smith",
+    "age": 37,
+    "nationality": "Singaporean",
+    "occupation": "Consultant",
+    "address": "462 Joseph Lane, South Shelbyport, VA 09836",
+    "customer_type": "SME",
+    "onboarding_date": "2018-03-20",
+    "last_kyc_date": "2022-01-04",
+    "pep_status": "No",
+    "risk_score": 52,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Unusual transaction patterns"
+    ],
+    "alerts_history": [
+      "High-risk jurisdiction"
+    ],
+    "missing_documents": [
+      "Tax returns",
+      "Beneficial ownership details",
+      "Business registration",
+      "Income proof"
+    ],
+    "recommended_documents": [
+      "Tax returns",
+      "Beneficial ownership details",
+      "Business registration",
+      "Income proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-01-04. No issues found.",
+    "id_proof": "Passport_7704079",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_30623",
+    "last_email_sent": "2024-06-12",
+    "customer_responses": "Partially responded",
+    "account_balance": 3556538,
+    "monthly_transactions": 10,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Jason Webb",
+    "case_priority": "Medium",
+    "due_date": "2025-12-12"
+  },
+  {
+    "customer_id": "CUS478829",
+    "name": "Jeffrey Robertson",
+    "age": 33,
+    "nationality": "Australian",
+    "occupation": "Import/Export Business",
+    "address": "8776 Sandra Groves, Josephfurt, NH 54998",
+    "customer_type": "SME",
+    "onboarding_date": "2020-08-02",
+    "last_kyc_date": "2022-02-24",
+    "pep_status": "No",
+    "risk_score": 28,
+    "risk_level": "Low",
+    "transaction_flags": [],
+    "alerts_history": [],
+    "missing_documents": [],
+    "recommended_documents": [],
+    "previous_case_notes": "Last reviewed on 2022-02-24. No issues found.",
+    "id_proof": "Passport_2233384",
+    "address_proof": "Utility Bill",
+    "business_docs": "Business_Reg_37183",
+    "last_email_sent": "2024-12-04",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 9255914,
+    "monthly_transactions": 36,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Timothy Werner",
+    "case_priority": "Low",
+    "due_date": "2025-12-18"
+  },
+  {
+    "customer_id": "CUS564643",
+    "name": "Candice Harris",
+    "age": 31,
+    "nationality": "Canadian",
+    "occupation": "Business Owner",
+    "address": "4582 Gibson Walks, Alyssaberg, NM 27390",
+    "customer_type": "Retail",
+    "onboarding_date": "2017-07-11",
+    "last_kyc_date": "2022-01-07",
+    "pep_status": "No",
+    "risk_score": 29,
+    "risk_level": "Low",
+    "transaction_flags": [
+      "Multiple small deposits"
+    ],
+    "alerts_history": [],
+    "missing_documents": [
+      "Address proof"
+    ],
+    "recommended_documents": [
+      "Address proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-01-07. Pending document verification.",
+    "id_proof": "Passport_7876943",
+    "address_proof": "Bank Statement",
+    "business_docs": "N/A",
+    "last_email_sent": "2024-01-06",
+    "customer_responses": "Confirmed receipt of request",
+    "account_balance": 7706693,
+    "monthly_transactions": 149,
+    "case_status": "Pending Review",
+    "assigned_analyst": "John Marks",
+    "case_priority": "Low",
+    "due_date": "2025-12-12"
+  },
+  {
+    "customer_id": "CUS478739",
+    "name": "Ellen Vang",
+    "age": 42,
+    "nationality": "British",
+    "occupation": "Entrepreneur",
+    "address": "4495 Tracy Cliffs, Lake Danielfort, VT 30893",
+    "customer_type": "Corporate",
+    "onboarding_date": "2020-12-05",
+    "last_kyc_date": "2021-07-28",
+    "pep_status": "No",
+    "risk_score": 31,
+    "risk_level": "Medium",
+    "transaction_flags": [
+      "Transactions to high-risk countries"
+    ],
+    "alerts_history": [
+      "Unusual activity pattern"
+    ],
+    "missing_documents": [
+      "Beneficial ownership details",
+      "Source of funds declaration"
+    ],
+    "recommended_documents": [
+      "Beneficial ownership details",
+      "Source of funds declaration"
+    ],
+    "previous_case_notes": "Last reviewed on 2021-07-28. Pending document verification.",
+    "id_proof": "Passport_5336315",
+    "address_proof": "Rental Agreement",
+    "business_docs": "Business_Reg_14255",
+    "last_email_sent": "2024-07-12",
+    "customer_responses": "Responded with requested documents",
+    "account_balance": 4400446,
+    "monthly_transactions": 161,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Thomas Silva",
+    "case_priority": "Low",
+    "due_date": "2025-12-15"
+  },
+  {
+    "customer_id": "CUS185132",
+    "name": "Randy Cox",
+    "age": 33,
+    "nationality": "Australian",
+    "occupation": "Retail Shop Owner",
+    "address": "45459 Adam Expressway Suite 514, Rachelbury, VI 87760",
+    "customer_type": "SME",
+    "onboarding_date": "2017-08-30",
+    "last_kyc_date": "2022-11-01",
+    "pep_status": "No",
+    "risk_score": 68,
+    "risk_level": "High",
+    "transaction_flags": [],
+    "alerts_history": [
+      "High-risk jurisdiction",
+      "Sanctions list match"
+    ],
+    "missing_documents": [
+      "Business registration",
+      "Income proof",
+      "Address proof",
+      "Updated ID proof"
+    ],
+    "recommended_documents": [
+      "Business registration",
+      "Income proof",
+      "Address proof",
+      "Updated ID proof"
+    ],
+    "previous_case_notes": "Last reviewed on 2022-11-01. Minor discrepancies resolved.",
+    "id_proof": "Passport_4911287",
+    "address_proof": "Bank Statement",
+    "business_docs": "Business_Reg_16256",
+    "last_email_sent": "2024-10-15",
+    "customer_responses": "Partially responded",
+    "account_balance": 5707043,
+    "monthly_transactions": 93,
+    "case_status": "Pending Review",
+    "assigned_analyst": "Thomas Krueger",
+    "case_priority": "Medium",
+    "due_date": "2025-12-04"
+  }
+]
